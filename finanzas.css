@@ -1,0 +1,61 @@
+.finanzas {
+  padding-bottom: 80px;
+}
+
+/* Resumen */
+.resumen-finanzas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: white;
+  padding: 14px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,.08);
+}
+
+.card.ingreso { border-top: 4px solid #43a047; }
+.card.gasto { border-top: 4px solid #e53935; }
+.card.balance { border-top: 4px solid #1e88e5; }
+
+/* Subtítulo */
+.subtitulo {
+  margin: 16px 0 10px;
+  font-size: 15px;
+  color: #444;
+}
+
+/* Movimiento */
+.movimiento {
+  background: white;
+  padding: 14px;
+  border-radius: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,.08);
+}
+
+.movimiento.ingreso {
+  border-left: 6px solid #43a047;
+}
+
+.movimiento.gasto {
+  border-left: 6px solid #e53935;
+}
+
+.movimiento small {
+  color: #666;
+}
+
+.badge-auto {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  background: #e3f2fd;
+  color: #1565c0;
+}

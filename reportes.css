@@ -1,0 +1,60 @@
+.reportes {
+  padding-bottom: 70px;
+}
+
+.form-card {
+  background: white;
+  padding: 16px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.08);
+  margin-bottom: 20px;
+}
+
+.form-card input,
+.form-card button {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+.form-card button {
+  border: none;
+  background: #3949ab;
+  color: white;
+}
+
+.resumen {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: white;
+  padding: 12px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,.08);
+}
+
+.ingreso { border-top: 4px solid #43a047; }
+.gasto { border-top: 4px solid #e53935; }
+.balance { border-top: 4px solid #1e88e5; }
+
+.mov {
+  background: white;
+  padding: 14px;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,.08);
+}
+
+.mov.ingreso { border-left: 6px solid #43a047; }
+.mov.gasto { border-left: 6px solid #e53935; }
+
+.mov small {
+  color: #666;
+}

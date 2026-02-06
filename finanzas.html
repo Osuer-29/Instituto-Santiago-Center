@@ -1,0 +1,40 @@
+<section class="finanzas">
+
+  <div class="header-modulo">
+    <h2>📊 Finanzas</h2>
+  </div>
+
+  <!-- RESUMEN -->
+  <div class="resumen-finanzas">
+    <div class="card ingreso">
+      <small>Ingresos</small>
+      <h3 id="totalIngresos">$0</h3>
+    </div>
+    <div class="card gasto">
+      <small>Gastos</small>
+      <h3 id="totalGastos">$0</h3>
+    </div>
+    <div class="card balance">
+      <small>Balance</small>
+      <h3 id="balance">$0</h3>
+    </div>
+  </div>
+
+  <!-- NUEVO MOVIMIENTO -->
+  <div class="form-card">
+    <select id="tipo">
+      <option value="gasto">Gasto</option>
+      <option value="ingreso">Ingreso manual</option>
+    </select>
+
+    <input id="concepto" placeholder="Concepto">
+    <input id="monto" type="number" placeholder="Monto">
+
+    <button id="btnGuardar">Registrar movimiento</button>
+  </div>
+
+  <!-- HISTORIAL -->
+  <h3 class="subtitulo">Movimientos recientes</h3>
+  <div id="listaMovimientos"></div>
+
+</section>

@@ -1,0 +1,57 @@
+.pagos {
+  padding-bottom: 80px;
+}
+
+.subtitulo {
+  margin: 16px 0 10px;
+  font-size: 15px;
+  color: #444;
+}
+
+/* Reutiliza form-card del sistema */
+.form-card select,
+.form-card input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.form-card button {
+  width: 100%;
+  padding: 16px;
+  border-radius: 14px;
+  border: none;
+  background: #43a047;
+  color: white;
+  font-size: 16px;
+}
+
+/* Tarjeta pago */
+.pago {
+  background: white;
+  padding: 14px;
+  border-radius: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,.08);
+}
+
+.pago strong {
+  font-size: 16px;
+}
+
+.pago small {
+  color: #666;
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  background: #e8f5e9;
+  color: #2e7d32;
+}
